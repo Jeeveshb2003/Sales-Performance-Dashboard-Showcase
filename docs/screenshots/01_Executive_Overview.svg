@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <rect width="800" height="400" fill="white"/>
+  <text x="20" y="40" font-family="Segoe UI, Arial" font-size="22" fill="#252423">Executive Overview</text>
+  <text x="20" y="80" font-family="Segoe UI, Arial" font-size="16" fill="#118DFF">Total Sales: $2.297M</text>
+  <text x="20" y="110" font-family="Segoe UI, Arial" font-size="16" fill="#01B8AA">Total Profit: $286.4k</text>
+  <text x="20" y="140" font-family="Segoe UI, Arial" font-size="16" fill="#1AAB40">Profit Margin: 12.5%</text>
+  <text x="20" y="170" font-family="Segoe UI, Arial" font-size="16" fill="#E66C37">Order Count: 5,010</text>
+  <text x="20" y="220" font-family="Segoe UI, Arial" font-size="14" fill="#666">KPI cards + Sales/Profit trend + Category/Segment/Region charts</text>
+</svg>
