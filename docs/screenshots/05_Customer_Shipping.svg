@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="350" viewBox="0 0 800 350">
+  <rect width="800" height="350" fill="white"/>
+  <text x="20" y="40" font-family="Segoe UI, Arial" font-size="22" fill="#252423">Customer & Shipping Analysis</text>
+  <text x="20" y="90" font-family="Segoe UI, Arial" font-size="15" fill="#118DFF">Top 10 Customers by Sales</text>
+  <text x="20" y="140" font-family="Segoe UI, Arial" font-size="15" fill="#E66C37">Average Ship Days by Region</text>
+  <text x="20" y="190" font-family="Segoe UI, Arial" font-size="15" fill="#01B8AA">Profit Margin by Segment</text>
+  <text x="20" y="250" font-family="Segoe UI, Arial" font-size="13" fill="#666">Clean three-panel layout matching the Power BI page</text>
+</svg>
